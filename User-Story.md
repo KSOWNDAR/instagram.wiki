@@ -3,13 +3,10 @@ User Story for Instagram Clone
 After enter a URL, a user is taken to newsfeed page if the user had already signed in or it takes to the Sign-in page
 
 Sign-in Page:
-*   1.As a user, I need to enter a valid mobile number or email and Password in a separate text fields and 
-*     click login.
-*   2.If the password and mail are matched, then the user is directly taken to 
-*     newsfeed page.
-*   3.Else it shows a error and asks to try again.
-*   [Note: If the user is new to instagram, the user needs to register by clicking the 
-*          sign-up button below sign-in button]
+*   As a user, I need to enter a valid mobile number or email and Password in a separate text fields and click login.
+*   If the password and mail are matched, then the user is directly taken to newsfeed page.
+*   Else it shows a error and asks to try again.
+*   [Note: If the user is new to instagram, the user needs to register by clicking the sign-up button below sign-in button]
 
 Registration Page:
   1.As a user, I can upload a profile picture, by selecting on "Choose Image" option, then the popup option to choose files will be displayed, I can 
