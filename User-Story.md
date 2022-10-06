@@ -1,41 +1,34 @@
-User Story for Instagram Clone 
+# User Story for Instagram Clone 
 
 After enter a URL, a user is taken to newsfeed page if the user had already signed in or it takes to the Sign-in page
 
-Sign-in Page:
+**Sign-in Page:**
 *   As a user, I need to enter a valid mobile number or email and Password in a separate text fields and click login.
 *   If the password and mail are matched, then the user is directly taken to newsfeed page.
 *   Else it shows a error and asks to try again.
-[Note: If the user is new to instagram, the user needs to register by clicking the sign-up button below sign-in button]
+* [Note: If the user is new to instagram, the user needs to register by clicking the sign-up button below sign-in button]
 
-Registration Page:
+**Registration Page:**
 *  As a user, I can upload a profile picture, by selecting on "Choose Image" option, then the popup option to choose files will be displayed, I can click on file and select Open to choose Image.
 *  As a user, I need to enter the mobile_number/email, full name, user name, password in a text field. The separate text field is available to each details.
 *  After entering the details click signup.
 *  Then the user directly taken to newsfeed page.
-[Note: If already user had an account, the user can click sign-in option which is below the sign-up button]
+* [Note: If already user had an account, the user can click sign-in option which is below the sign-up button]
 
-Newsfeed Page:
+**Newsfeed Page:**
   As a registered user,
-   1.I can able to see the posts of friends and also like the post.
-   2.By clicking on post image I can view the post with comments.
-   3.I can add comments to the post by clicking on comments icon below post image, and add the comment in the text field which is
-     located in bottom of page with a label "Add a comment".
-   4.By clicking the user account name or image icon I can view the profile 
-     details of that account in "profile page".
-   5.From newsfeed page I can add post by click on plus icon in top right 
-     corner of page, it will redirect to "create post" page. 
-   6.I can also view my profile page by clicking on my profile icon in    
-     top right corner.
+*  I can able to see the posts of friends and also like the post.
+*  By clicking on post image I can view the post with comments.
+*  I can add comments to the post by clicking on comments icon below post image, and add the comment in the text field which is located in bottom of page with a label "Add a comment".
+*  By clicking the user account name or image icon I can view the profile details of that account in "profile page".
+*  From newsfeed page I can add post by click on plus icon in top right corner of page, it will redirect to "create post" page. 
+*  I can also view my profile page by clicking on my profile icon in top right corner.
 
-Create Post Page: 
-  1.As a user, I can add only one image per post by selecting on "Choose Image" option, then the popup option to choose files will be displayed, I can 
-    click on file and select Open to choose Image. No filter options are available for image, it has to be posted as it is.
-  2.I can also add caption if needed in a text area, it is optional. 
-  3.Then, if the user click on "create post" button, it takes the user to newsfeed page and the user
-    can view post which is created now.
-  4.As a user, I can also have a option to cancel the post while creating by clicking     
-    the cancel button, then it redirects me to previous page.
+**Create Post Page:** 
+*  As a user, I can add only one image per post by selecting on "Choose Image" option, then the popup option to choose files will be displayed, I can click on file and select Open to choose Image. No filter options are available for image, it has to be posted as it is.
+*  I can also add caption if needed in a text area, it is optional. 
+*  Then, if the user click on "create post" button, it takes the user to newsfeed page and the user can view post which is created now.
+*  As a user, I can also have a option to cancel the post while creating by clicking the cancel button, then it redirects me to previous page.
 
 Profile Page:
   1.In profile page the user can view the profile picture and the user name.
