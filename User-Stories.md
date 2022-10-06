@@ -16,7 +16,7 @@ After enter a URL, a user is taken to newsfeed page if the user had already sign
 * [Note: If already user had an account, the user can click sign-in option which is below the sign-up button]
 
 **Newsfeed Page**
-  As a registered user,
+  > As a registered user,
 *  I can able to see the posts of friends and also like the post.
 *  By clicking on post image I can view the post with comments.
 *  I can add comments to the post by clicking on comments icon below post image, and add the comment in the text field which is located in bottom of page with a label "Add a comment".
