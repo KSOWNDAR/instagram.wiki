@@ -15,33 +15,35 @@ User Story
 After enter a URL, a user will take to newsfeed page if already signed in or it takes to the Sign-in page
 
 Sign-in Page
-  1.The user needs to enter a valid mobile number or email and Password and 
+  1.As a user, I need to enter a valid mobile number or email and Password and 
     click login.
-  2.If the password and mail are matched, then the page is directly taken to 
+  2.If the password and mail are matched, then the user is directly taken to 
     newsfeed page.
   3.Else it shows a error and asks to try again.
-  [Note: If he is new to instagram, he needs to register by clicking the 
+  [Note: If the user is new to instagram, the user needs to register by clicking the 
          sign-up button below sign-in button]
 
 Registration Page:
-  1.The user can upload a profile picture.
-  2.The user needs to enter the mobile number/email, full name, user name,  
+  1.As a user, I can upload a profile picture.
+  2.As a user, I need to enter the mobile_number/email, full name, user name,  
     password.
   3.After entering the details click signup.
   4.Then the user directly taken to newsfeed page.
-  [Note: If already user had an account he can click sign-in option which is 
+  [Note: If already user had an account, the user can click sign-in option which is 
          below the sign-up button]
 
 Newsfeed Page:
-  1.The user can able to see the posts of friends and also add like to image.
-  2.By clicking on post he can view and add the comments for that post.
-  3.By clicking the user account name or image icon he can view the profile 
-    details.
-  4.From newsfeed page he can add post by click on plus icon in top right 
-    corner of page. 
-  5.The user can also view a profile page by clicking on his profile icon in    
-    top right corner.
-  6.There is no pagination and all posts are visible in one page.
+  As a user,
+   1.I can able to see the posts of friends and also like to the post.
+   2.By clicking on post I can view the post with comments.
+   3.I can add comments to the post 
+   3.By clicking the user account name or image icon he can view the profile 
+     details.
+   4.From newsfeed page he can add post by click on plus icon in top right 
+     corner of page. 
+   5.The user can also view a profile page by clicking on his profile icon in    
+     top right corner.
+   6.There is no pagination and all posts are visible in one page.
 
 Create post Page: 
   1.In Create post page, he can add only one image per post.
