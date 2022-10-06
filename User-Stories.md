@@ -1,4 +1,4 @@
-# User Story for Instagram Clone 
+# User Stories for Instagram Clone 
 
 After enter a URL, a user is taken to newsfeed page if the user had already signed in or it takes to the Sign-in page
 
